@@ -26,6 +26,13 @@
 #### post 후 결과
 ![그림8](https://user-images.githubusercontent.com/56015798/85233515-f97fd600-b441-11ea-8b12-1b1d3d2a0cf4.png)
 
+# PUT
+
+### PUT http://localhost: 9090/api/v1/products/{id}
+---
+#### id 11 product의 내용 update
+![그림9](https://user-images.githubusercontent.com/56015798/85233598-8d51a200-b442-11ea-866e-449c0e910893.png)
+
 
 
 
