@@ -12,6 +12,10 @@
 
 ![그림5](https://user-images.githubusercontent.com/56015798/85233446-339ca800-b441-11ea-84b0-7a680ce2c29a.png)
 
+### Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}
+
+![그림6](https://user-images.githubusercontent.com/56015798/85233472-7c546100-b441-11ea-91eb-2d1cc1e43dd1.png)
+
 
 
 
