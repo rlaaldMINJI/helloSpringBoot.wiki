@@ -4,7 +4,8 @@
 
 ![그림1](https://user-images.githubusercontent.com/56015798/85233268-000d4e00-b440-11ea-8aff-dce45cc8d321.png)
 ![그림2](https://user-images.githubusercontent.com/56015798/85233354-80cc4a00-b440-11ea-9634-b232c11ab9b8.png)
-![그림4](https://user-images.githubusercontent.com/56015798/85233402-d43e9800-b440-11ea-8b24-6f7958ab96bb.png)
+![그림3](https://user-images.githubusercontent.com/56015798/85233428-fc2dfb80-b440-11ea-96f0-9eb5152c7ade.png)
+![그림4](https://user-images.githubusercontent.com/56015798/85233429-fcc69200-b440-11ea-9dbb-48a022ca0b4c.png)
 
 
 
