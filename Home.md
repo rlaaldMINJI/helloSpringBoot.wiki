@@ -1,4 +1,4 @@
-###GET
+### GET
 ## Get full list of products: http://localhost: 9090/api/v1/products
 ---
 
