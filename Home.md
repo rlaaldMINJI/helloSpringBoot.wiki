@@ -7,6 +7,11 @@
 ![그림3](https://user-images.githubusercontent.com/56015798/85233428-fc2dfb80-b440-11ea-96f0-9eb5152c7ade.png)
 ![그림4](https://user-images.githubusercontent.com/56015798/85233429-fcc69200-b440-11ea-9dbb-48a022ca0b4c.png)
 
+### Get details of products with id=N: http://localhost:8080/api/v1/products/{id}
+---
+
+![그림5](https://user-images.githubusercontent.com/56015798/85233446-339ca800-b441-11ea-84b0-7a680ce2c29a.png)
+
 
 
 
